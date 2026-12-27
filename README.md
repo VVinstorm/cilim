@@ -1,6 +1,6 @@
 # Цилим (CILIM)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25693088.svg)](https://doi.org/10.5281/zenodo.25693088)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25695182.svg)](https://doi.org/10.5281/zenodo.25695182)
 
 **Цилим** — минимальная грань (порог), за которой длина теряет применимость; предел измеримости пространства.
 
