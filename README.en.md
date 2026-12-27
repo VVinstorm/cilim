@@ -15,3 +15,5 @@ This is a **terminological project**, not a new physical concept. The idea of th
 `cilim.md.ots` fixes the publication date of the **wording of the term**, not priority over the idea.
 
 Cilim combines two senses: **operational** (the limit beyond which length cannot be measured) and **ontological** (the boundary beyond which space ceases to be continuous).
+
+**Pronunciation note:** `CILIM` is read in English as [ˈsɪlɪm]; `TSILIM` is an optional phonetic spelling to convey the Russian [ˈtsilɪm].
