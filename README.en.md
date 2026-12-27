@@ -1,5 +1,7 @@
 # CILIM
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25695182.svg)](https://doi.org/10.5281/zenodo.25695182)
+
 **Cilim** — the minimal edge (threshold) beyond which length ceases to be applicable; the limit of measurability of space.
 
 ## Where to start
