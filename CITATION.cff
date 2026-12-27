@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this term, please cite it as below."
+title: "CILIM: terminological project"
+abstract: "Cilim is a terminological project: a concept for the limit of applicability of length. It is not a new physical concept — the idea already exists as minimal length, operational limit, and Planck length. The novelty lies in the etymological assembly (cilium + limen) and the compactness of the form."
+authors:
+  - family-names: "VVinstorm"
+    given-names: ""
+version: "1.0.1"
+doi: "10.5281/zenodo.25695182"
+license: "CC-BY-4.0"
+url: "https://github.com/VVinstorm/cilim"
+repository-code: "https://github.com/VVinstorm/cilim"
+keywords:
+  - terminology
+  - length
+  - measurability
+  - minimal length
+  - Planck length
+  - cilium
+  - limen
